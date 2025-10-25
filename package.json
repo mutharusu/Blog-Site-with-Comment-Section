@@ -1,0 +1,36 @@
+{
+  "name": "fullstack-blog",
+  "version": "1.0.0",
+  "description": "A full-stack blog site with authentication and comments",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "connect-mongo": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.2",
+    "lucide-react": "0.547.0",
+    "mongoose": "^7.8.7",
+    "next": "16.0.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tailwind-merge": "3.3.1",
+    "tailwindcss-animate": "1.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.9.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "nodemon": "^3.1.10",
+    "postcss": "8.5.6",
+    "tailwindcss": "4.1.16",
+    "typescript": "5.9.3"
+  }
+}
